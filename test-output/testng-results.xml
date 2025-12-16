@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-16T09:21:53 IST" name="Suite" finished-at="2025-08-16T09:23:47 IST" duration-ms="114051">
+    <groups>
+      <group name="Regression">
+        <method signature="ToCreateOrganizationTest.toCreateOrganization_001()[pri:0, instance:organizationsTest.ToCreateOrganizationTest@5fbe4146]" name="toCreateOrganization_001" class="organizationsTest.ToCreateOrganizationTest"/>
+        <method signature="ToCreateorganizationWithDDTest.toCerateOrganization_002()[pri:0, instance:organizationsTest.ToCreateorganizationWithDDTest@79d8407f]" name="toCerateOrganization_002" class="organizationsTest.ToCreateorganizationWithDDTest"/>
+        <method signature="ToSelectIndustryAndTitleTest.toSelectIndustryAndTitle_003()[pri:0, instance:organizationsTest.ToSelectIndustryAndTitleTest@1e66f1f5]" name="toSelectIndustryAndTitle_003" class="organizationsTest.ToSelectIndustryAndTitleTest"/>
+      </group> <!-- Regression -->
+      <group name="smoke">
+        <method signature="ToCreateContactTest.toCreateContact_001()[pri:0, instance:contactsTest.ToCreateContactTest@4e50c791]" name="toCreateContact_001" class="contactsTest.ToCreateContactTest"/>
+        <method signature="ToCreateContactwithOrgclickTest.toCreateContactAndClickOrg_005()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" name="toCreateContactAndClickOrg_005" class="contactsTest.ToCreateContactwithOrgclickTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-16T09:21:53 IST" name="Test" finished-at="2025-08-16T09:23:47 IST" duration-ms="114051">
+      <class name="organizationsTest.ToCreateorganizationWithDDTest">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:organizationsTest.ToCreateorganizationWithDDTest@79d8407f]" started-at="2025-08-16T09:22:20 IST" name="beforeClassConfig" finished-at="2025-08-16T09:22:22 IST" duration-ms="1828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:organizationsTest.ToCreateorganizationWithDDTest@79d8407f]" started-at="2025-08-16T09:22:22 IST" name="beforeMethodConfig" finished-at="2025-08-16T09:22:25 IST" duration-ms="3524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="toCerateOrganization_002()[pri:0, instance:organizationsTest.ToCreateorganizationWithDDTest@79d8407f]" started-at="2025-08-16T09:22:25 IST" name="toCerateOrganization_002" finished-at="2025-08-16T09:22:39 IST" duration-ms="13793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCerateOrganization_002 -->
+        <test-method is-config="true" signature="afterMethodConfig()[pri:0, instance:organizationsTest.ToCreateorganizationWithDDTest@79d8407f]" started-at="2025-08-16T09:22:39 IST" name="afterMethodConfig" finished-at="2025-08-16T09:22:41 IST" duration-ms="2105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:organizationsTest.ToCreateorganizationWithDDTest@79d8407f]" started-at="2025-08-16T09:22:41 IST" name="afterClassConfig" finished-at="2025-08-16T09:22:41 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- organizationsTest.ToCreateorganizationWithDDTest -->
+      <class name="organizationsTest.ToSelectIndustryAndTitleTest">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:organizationsTest.ToSelectIndustryAndTitleTest@1e66f1f5]" started-at="2025-08-16T09:23:03 IST" name="beforeClassConfig" finished-at="2025-08-16T09:23:05 IST" duration-ms="1829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:organizationsTest.ToSelectIndustryAndTitleTest@1e66f1f5]" started-at="2025-08-16T09:23:05 IST" name="beforeMethodConfig" finished-at="2025-08-16T09:23:08 IST" duration-ms="3512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="toSelectIndustryAndTitle_003()[pri:0, instance:organizationsTest.ToSelectIndustryAndTitleTest@1e66f1f5]" started-at="2025-08-16T09:23:08 IST" name="toSelectIndustryAndTitle_003" finished-at="2025-08-16T09:23:22 IST" duration-ms="14059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toSelectIndustryAndTitle_003 -->
+        <test-method is-config="true" signature="afterMethodConfig()[pri:0, instance:organizationsTest.ToSelectIndustryAndTitleTest@1e66f1f5]" started-at="2025-08-16T09:23:22 IST" name="afterMethodConfig" finished-at="2025-08-16T09:23:24 IST" duration-ms="2060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:organizationsTest.ToSelectIndustryAndTitleTest@1e66f1f5]" started-at="2025-08-16T09:23:24 IST" name="afterClassConfig" finished-at="2025-08-16T09:23:25 IST" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- organizationsTest.ToSelectIndustryAndTitleTest -->
+      <class name="organizationsTest.ToCreateOrganizationTest">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:organizationsTest.ToCreateOrganizationTest@5fbe4146]" started-at="2025-08-16T09:22:41 IST" name="beforeClassConfig" finished-at="2025-08-16T09:22:43 IST" duration-ms="1827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:organizationsTest.ToCreateOrganizationTest@5fbe4146]" started-at="2025-08-16T09:22:43 IST" name="beforeMethodConfig" finished-at="2025-08-16T09:22:47 IST" duration-ms="3399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="toCreateOrganization_001()[pri:0, instance:organizationsTest.ToCreateOrganizationTest@5fbe4146]" started-at="2025-08-16T09:22:47 IST" name="toCreateOrganization_001" finished-at="2025-08-16T09:23:01 IST" duration-ms="14165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCreateOrganization_001 -->
+        <test-method is-config="true" signature="afterMethodConfig()[pri:0, instance:organizationsTest.ToCreateOrganizationTest@5fbe4146]" started-at="2025-08-16T09:23:01 IST" name="afterMethodConfig" finished-at="2025-08-16T09:23:03 IST" duration-ms="2035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:organizationsTest.ToCreateOrganizationTest@5fbe4146]" started-at="2025-08-16T09:23:03 IST" name="afterClassConfig" finished-at="2025-08-16T09:23:03 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- organizationsTest.ToCreateOrganizationTest -->
+      <class name="contactsTest.ToCreateContactwithOrgclickTest">
+        <test-method is-config="true" signature="beforeSuitConfig()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:21:53 IST" name="beforeSuitConfig" finished-at="2025-08-16T09:21:53 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuitConfig -->
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:21:53 IST" name="beforeClassConfig" finished-at="2025-08-16T09:21:56 IST" duration-ms="2649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:21:56 IST" name="beforeMethodConfig" finished-at="2025-08-16T09:21:59 IST" duration-ms="3472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="toCreateContactAndClickOrg_005()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:21:59 IST" name="toCreateContactAndClickOrg_005" finished-at="2025-08-16T09:22:18 IST" duration-ms="18440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCreateContactAndClickOrg_005 -->
+        <test-method is-config="true" signature="afterMethodConfig()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:22:18 IST" name="afterMethodConfig" finished-at="2025-08-16T09:22:19 IST" duration-ms="1849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:22:19 IST" name="afterClassConfig" finished-at="2025-08-16T09:22:20 IST" duration-ms="372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+        <test-method is-config="true" signature="afterSuiteConfig()[pri:0, instance:contactsTest.ToCreateContactwithOrgclickTest@609cd4d8]" started-at="2025-08-16T09:23:47 IST" name="afterSuiteConfig" finished-at="2025-08-16T09:23:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuiteConfig -->
+      </class> <!-- contactsTest.ToCreateContactwithOrgclickTest -->
+      <class name="contactsTest.ToCreateContactTest">
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:contactsTest.ToCreateContactTest@4e50c791]" started-at="2025-08-16T09:23:25 IST" name="beforeClassConfig" finished-at="2025-08-16T09:23:26 IST" duration-ms="1824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:contactsTest.ToCreateContactTest@4e50c791]" started-at="2025-08-16T09:23:26 IST" name="beforeMethodConfig" finished-at="2025-08-16T09:23:30 IST" duration-ms="3658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="toCreateContact_001()[pri:0, instance:contactsTest.ToCreateContactTest@4e50c791]" started-at="2025-08-16T09:23:30 IST" name="toCreateContact_001" finished-at="2025-08-16T09:23:45 IST" duration-ms="14671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCreateContact_001 -->
+        <test-method is-config="true" signature="afterMethodConfig()[pri:0, instance:contactsTest.ToCreateContactTest@4e50c791]" started-at="2025-08-16T09:23:45 IST" name="afterMethodConfig" finished-at="2025-08-16T09:23:47 IST" duration-ms="1865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodConfig -->
+        <test-method is-config="true" signature="afterClassConfig()[pri:0, instance:contactsTest.ToCreateContactTest@4e50c791]" started-at="2025-08-16T09:23:47 IST" name="afterClassConfig" finished-at="2025-08-16T09:23:47 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassConfig -->
+      </class> <!-- contactsTest.ToCreateContactTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
